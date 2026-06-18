@@ -166,9 +166,9 @@ index.html Uploaded Successfully!
 ### Website Deployed Successfully
 
 ```text
-Static Website Available at:
+[Static Website Available at:
 [http://bucket-name.s3-website-ap-south-1.amazonaws.com](https://utkarsha-static-website-2026.s3.ap-south-1.amazonaws.com/index.html)
-
+](https://utkarsha-static-website-2026.s3.ap-south-1.amazonaws.com/index.html)
 ```
 
 ---
